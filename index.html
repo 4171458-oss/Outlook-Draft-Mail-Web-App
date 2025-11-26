@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draft Mail Generator - פתיחת טיוטות מייל ב־Outlook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>📧 פתיחת טיוטות מייל ב־Outlook</h2>
+
+        <form action="/send" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="subject">נושא המייל:</label>
+                <input type="text" id="subject" name="subject" required placeholder="הזן את נושא המייל">
+            </div>
+
+            <div class="form-group">
+                <label for="recipients">נמענים:</label>
+                <input type="text" id="recipients" name="recipients" required placeholder="example@email.com, another@email.com" dir="ltr" style="direction: ltr; text-align: left;">
+                <div class="help-text">הפרד בין כתובות מייל בפסיק</div>
+            </div>
+
+            <div class="form-group">
+                <label for="body">תוכן המייל:</label>
+                <textarea id="body" name="body" rows="5" placeholder="הזן את תוכן ההודעה"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="cvFile">קורות חיים (קובץ מצורף):</label>
+                <input type="file" id="cvFile" name="cvFile" accept=".pdf,.doc,.docx">
+                <div class="help-text">ניתן לצרף קובץ PDF או Word</div>
+            </div>
+
+            <button type="submit">
+                <span class="icon">📧</span> פתח טיוטות
+            </button>
+        </form>
+    </div>
+</body>
+</html>
